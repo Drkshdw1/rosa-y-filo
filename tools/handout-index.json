@@ -1,0 +1,208 @@
+{
+  "beast": [
+    {
+      "src": "handouts/beast/01.webp",
+      "name": "Crear el personaje"
+    },
+    {
+      "src": "handouts/beast/02.webp",
+      "name": "Vínculos y verdades"
+    },
+    {
+      "src": "handouts/beast/03.webp",
+      "name": "Movimientos incluidos"
+    },
+    {
+      "src": "handouts/beast/04.webp",
+      "name": "Movimientos a elección"
+    }
+  ],
+  "rogue": [
+    {
+      "src": "handouts/rogue/01.webp",
+      "name": "Crear el personaje"
+    },
+    {
+      "src": "handouts/rogue/02.webp",
+      "name": "Vínculos y verdades"
+    },
+    {
+      "src": "handouts/rogue/03.webp",
+      "name": "Movimientos incluidos"
+    },
+    {
+      "src": "handouts/rogue/04.webp",
+      "name": "Movimientos a elección (1/2)"
+    },
+    {
+      "src": "handouts/rogue/05.webp",
+      "name": "Movimientos a elección (2/2)"
+    }
+  ],
+  "chosen": [
+    {
+      "src": "handouts/chosen/01.webp",
+      "name": "Crear el personaje (1/2)"
+    },
+    {
+      "src": "handouts/chosen/02.webp",
+      "name": "Crear el personaje (2/2)"
+    },
+    {
+      "src": "handouts/chosen/03.webp",
+      "name": "Vínculos y verdades"
+    },
+    {
+      "src": "handouts/chosen/04.webp",
+      "name": "Movimientos incluidos"
+    },
+    {
+      "src": "handouts/chosen/05.webp",
+      "name": "Movimientos a elección (1/2)"
+    },
+    {
+      "src": "handouts/chosen/06.webp",
+      "name": "Movimientos a elección (2/2)"
+    }
+  ],
+  "devoted": [
+    {
+      "src": "handouts/devoted/01.webp",
+      "name": "Crear el personaje"
+    },
+    {
+      "src": "handouts/devoted/02.webp",
+      "name": "Vínculos y verdades"
+    },
+    {
+      "src": "handouts/devoted/03.webp",
+      "name": "Movimientos incluidos"
+    },
+    {
+      "src": "handouts/devoted/04.webp",
+      "name": "Movimientos a elección (1/2)"
+    },
+    {
+      "src": "handouts/devoted/05.webp",
+      "name": "Movimientos a elección (2/2)"
+    }
+  ],
+  "infamous": [
+    {
+      "src": "handouts/infamous/01.webp",
+      "name": "Crear el personaje"
+    },
+    {
+      "src": "handouts/infamous/02.webp",
+      "name": "Vínculos y verdades"
+    },
+    {
+      "src": "handouts/infamous/03.webp",
+      "name": "Movimientos incluidos"
+    },
+    {
+      "src": "handouts/infamous/04.webp",
+      "name": "Movimientos a elección (1/2)"
+    },
+    {
+      "src": "handouts/infamous/05.webp",
+      "name": "Movimientos a elección (2/2)"
+    }
+  ],
+  "nature": [
+    {
+      "src": "handouts/nature/01.webp",
+      "name": "Crear el personaje (1/2)"
+    },
+    {
+      "src": "handouts/nature/02.webp",
+      "name": "Crear el personaje (2/2)"
+    },
+    {
+      "src": "handouts/nature/03.webp",
+      "name": "Vínculos y verdades"
+    },
+    {
+      "src": "handouts/nature/04.webp",
+      "name": "Movimientos incluidos"
+    },
+    {
+      "src": "handouts/nature/05.webp",
+      "name": "Movimientos a elección (1/2)"
+    },
+    {
+      "src": "handouts/nature/06.webp",
+      "name": "Movimientos a elección (2/2)"
+    }
+  ],
+  "seeker": [
+    {
+      "src": "handouts/seeker/01.webp",
+      "name": "Crear el personaje (1/2)"
+    },
+    {
+      "src": "handouts/seeker/02.webp",
+      "name": "Crear el personaje (2/2)"
+    },
+    {
+      "src": "handouts/seeker/03.webp",
+      "name": "Vínculos y verdades"
+    },
+    {
+      "src": "handouts/seeker/04.webp",
+      "name": "Movimientos incluidos"
+    },
+    {
+      "src": "handouts/seeker/05.webp",
+      "name": "Movimientos a elección (1/2)"
+    },
+    {
+      "src": "handouts/seeker/06.webp",
+      "name": "Movimientos a elección (2/2)"
+    }
+  ],
+  "spooky": [
+    {
+      "src": "handouts/spooky/01.webp",
+      "name": "Crear el personaje"
+    },
+    {
+      "src": "handouts/spooky/02.webp",
+      "name": "Vínculos y verdades"
+    },
+    {
+      "src": "handouts/spooky/03.webp",
+      "name": "Movimientos incluidos"
+    },
+    {
+      "src": "handouts/spooky/04.webp",
+      "name": "Movimientos a elección (1/2)"
+    },
+    {
+      "src": "handouts/spooky/05.webp",
+      "name": "Movimientos a elección (2/2)"
+    }
+  ],
+  "trickster": [
+    {
+      "src": "handouts/trickster/01.webp",
+      "name": "Crear el personaje"
+    },
+    {
+      "src": "handouts/trickster/02.webp",
+      "name": "Vínculos y verdades"
+    },
+    {
+      "src": "handouts/trickster/03.webp",
+      "name": "Movimientos incluidos"
+    },
+    {
+      "src": "handouts/trickster/04.webp",
+      "name": "Movimientos a elección (1/2)"
+    },
+    {
+      "src": "handouts/trickster/05.webp",
+      "name": "Movimientos a elección (2/2)"
+    }
+  ]
+}
