@@ -1,0 +1,210 @@
+.rosa-sheet .window-content{padding:0}.rosa-scroll{overflow:auto;min-height:0;flex:1;background:#fbf3eb}.rose{--wine:#52203b;--ink:#382534;--paper:#fbf3eb;--petal:#f4dce2;color:var(--ink);background:var(--paper);font:14px/1.4 system-ui;color-scheme:light}.rose *{box-sizing:border-box}.rose header{padding:20px 24px;background:linear-gradient(115deg,var(--wine),#872e52);color:#fff4e7;position:relative}.rose header:after{content:"✦";position:absolute;right:24px;top:10px;color:#efb9a1;font-size:44px;pointer-events:none}.rose header small{letter-spacing:2px;font-size:10px}.rose :is(input,textarea,select,button){color:var(--ink);background:#fff9f3;border:1px solid #cdaeb9;border-radius:5px;font:inherit;padding:4px;height:auto}.rose option{background:white;color:#382534}.rose header input{background:#fff3ef;color:#402032}.rose header input[name=name]{display:block;background:transparent;color:inherit;border:0;font:italic 34px Georgia;width:85%;margin:5px 0 12px}.rose input[type=number]{width:55px}.rose input[name$=pronouns]{width:28%}.rose input[type=checkbox]{appearance:auto;width:15px;height:15px;vertical-align:middle;accent-color:var(--wine)}.rose input[type=checkbox]::before,.rose input[type=checkbox]::after{content:none}.rose nav{display:flex;background:#ead4d7;padding:8px;gap:5px}.rose nav button{flex:1}.rose button{cursor:pointer;width:auto;padding:5px 11px}.rose button[aria-pressed=true],.rose button:hover{background:var(--wine);color:white}.rose fieldset{margin:0;padding:6px 20px 22px;border:0;min-width:0;display:block}.rose h3{color:var(--wine);font:italic 23px Georgia;border:0;margin:14px 0 9px;text-shadow:none}.rose .row,.rose .chips{display:flex;gap:6px;align-items:center}.rose .row{justify-content:space-between}.rose .chips{flex-wrap:wrap}.rose .chips label{font-size:12px}.rose .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(62px,1fr));gap:5px}.rose .stats label{text-align:center;background:var(--petal);padding:7px;border-radius:6px}.rose select{width:auto}.rose .stats select{display:block;margin:3px auto 0;font:bold 18px Georgia}.rose article{border-top:1px solid #dbc6c8;padding:9px 0}.rose article small{display:block;margin:3px 0 6px;font-size:13px}.rose textarea{width:100%}
+
+/* Cabecera y retrato */
+.rose .illustrated {display:grid;grid-template-columns:38% 1fr;align-items:stretch;padding:0;border-bottom:3px solid #491638;background:#ffedd5 url(art/cielo.webp) right top/cover}
+.rose .illustrated:after {display:none}
+.rose .portrait-frame,.rf-portrait-editor .portrait-frame {position:relative;overflow:hidden;padding:0;border:0;border-radius:0;background:#4b2744;aspect-ratio:1.75;min-width:0}
+.rose .portrait-frame {height:100%;width:100%;border-right:4px solid #54203b}
+.portrait-frame img {display:block;width:100%;height:100%;object-fit:cover;border:0;border-radius:0}
+.rose .portrait-frame span {position:absolute;bottom:6px;left:8px;color:white;background:#481331;padding:2px 9px;border-radius:3px;font-size:12px}
+.rose .identity {padding:12px 15px;align-self:stretch;background:linear-gradient(90deg,#ffecd6ee,#fff1daaa);min-width:0;color:#441431}
+.rose .identity>b {font-size:13px;font-weight:800;letter-spacing:.03em}
+.rose .identity input[name=name] {color:#461236;font:italic 900 clamp(25px,4vw,36px)/1.1 'Barlow Condensed',system-ui;width:100%;margin:2px 0 7px}
+.rose .identity-fields {display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.rose .identity-fields input {font-size:12px;background:#fff2df;color:#40152e;border-color:#976275}
+.rose .identity-fields input[name$=pronouns] {width:9ch}
+.rose .identity-fields input[type=number] {width:50px}
+.rose .identity-fields label {font-size:12px;font-weight:700}
+.rose.rf-beast {--wine:#601138;--paper:#fff1dc;--ink:#351329;background:var(--paper)}
+.rf-beast nav {background:#fff1dc;border-bottom:2px solid #6b2043;padding:4px 8px;gap:3px;flex-wrap:wrap}
+.rf-beast nav button {border-radius:0;transform:skew(-6deg);font-weight:750;border-color:#933652;background:#ffe0cc}
+.rf-beast nav button[aria-pressed=true] {background:#9e174a;color:white}
+.rf-beast h3 {font:italic 800 21px/1.2 'Barlow Condensed',system-ui;color:#5a1638;border-bottom:2px solid #df7793;padding-bottom:4px}
+.rf-beast .stats {gap:3px;grid-template-columns:repeat(5,minmax(0,1fr))}
+.rf-beast .stats label {background:#69193e;color:white;font-size:clamp(10px,2vw,13px);font-weight:700;clip-path:polygon(0 22%,12% 2%,35% 0,50% 12%,65% 0,88% 2%,100% 22%,97% 49%,50% 100%,3% 49%);border-radius:0;padding:13px 0 19px}
+.rf-beast .stats label:focus-within {background:#064e56}
+.rf-beast .stats select {width:3.1em;background:#fff2df;color:#431833;font:bold 16px system-ui;padding:1px}
+.rf-beast .condition-list {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:start}
+.rf-beast .condition-list label {display:grid;justify-items:center;position:relative;cursor:pointer;font-size:12px;font-weight:650;overflow-wrap:anywhere}
+.rf-beast .condition-list input {position:absolute;opacity:0}
+.rf-beast .condition-heart:before {content:'♡';font:30px/1 system-ui;color:#531331}
+.rf-beast .condition-list input:checked + .condition-heart:before {content:'💔';font-size:25px;line-height:30px}
+.rf-beast .condition-list input:focus-visible + .condition-heart {outline:2px solid #176a6e}
+.rose .bond-hearts {color:#a4164d;font-size:18px;white-space:nowrap;letter-spacing:1px}
+.rose .claws {display:inline-flex;gap:5px;margin-left:10px}
+.rose .claws i {display:block;width:9px;height:20px;transform:skew(-24deg);border:1px solid #711c43;border-radius:85% 0}
+.rose .claws .filled {background:#711c43}
+.rf-beast article {border-left:3px solid #d15e79;background:#fff6e8;padding:8px 11px;margin:6px 0}
+.rf-portrait-editor {width:min(410px,90vw);border:2px solid #6c2648;border-radius:8px;padding:16px;background:#fff1dc;color:#431431;font:14px system-ui;max-height:90vh;overflow:auto}
+.rf-portrait-editor::backdrop {background:#210e20a8}
+.rf-portrait-editor .portrait-frame {width:100%;touch-action:none;cursor:grab}
+.rf-portrait-editor h2 {margin-top:0;font:italic 700 24px system-ui;color:#501735}
+.rf-portrait-editor label {display:grid;grid-template-columns:85px 1fr;align-items:center;padding:4px}
+.rf-portrait-editor input {accent-color:#96294b}
+.rf-portrait-editor .portrait-actions {display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.rf-portrait-editor button {width:auto;background:#ffe1cf;color:#461938;padding:6px;border:1px solid #975970}
+.rf-portrait-editor button[data-do=save] {background:#65183c;color:white}
+.rf-choice {width:min(490px,92vw);max-height:88vh;overflow:auto;box-sizing:border-box;padding:18px;border:2px solid #6c2648;border-radius:8px;color:#42162e;background:#fff2df;font:14px/1.45 system-ui;color-scheme:light}
+.rf-choice::backdrop {background:#210e20a8}
+.rf-choice section {max-height:44vh;overflow:auto;padding-right:10px}
+.rf-choice h2,.rf-choice h3,.rf-choice h4 {color:#531431;margin:.5em 0}
+.rf-choice h2 {margin-top:0}
+.rf-choice button,.rose .rf-move {width:auto;padding:5px 12px;color:#58183b;background:#ffecd5;border:1px solid #974c64;border-radius:4px;cursor:pointer;margin:2px}
+.rf-choice button[aria-pressed=true],.rf-choice button:hover,.rose .rf-move:hover {background:#63183e;color:white}
+.rf-choice button:disabled {opacity:.55}
+.rose .rf-move {font-weight:750;margin:0}
+
+/* Tintas del cuaderno. El ancho se mide sobre la hoja, incluso en una ventana flotante. */
+.rosa-scroll {container-type:inline-size}
+.rose .illustrated {background-color:#ffb6a4}
+.rose .identity {display:flex;flex-direction:column;justify-content:center;gap:4px;padding:12px clamp(8px,2cqw,20px);background:linear-gradient(100deg,#ffe4b9 8%,#ffcab1df 67%,#ffb0ac65)}
+.rose .identity>b {align-self:flex-start;border-radius:2px;background:#501638;color:#fff4d8;padding:2px 8px;line-height:1.55}
+.rose .identity input[name=name] {display:block;min-width:0;height:1.35em;margin:0;font-size:clamp(23px,5cqw,42px)}
+.rose .identity-fields input[name$=pronouns] {width:12ch;max-width:100%}
+.rose.rf-beast .illustrated {grid-template-columns:31% minmax(0,1fr) clamp(92px,20cqw,190px);align-items:stretch}
+.rose .rf-emblem {display:grid;place-items:center;min-width:0;padding:8px 8%;background:radial-gradient(circle,#fff6c53a 1px,transparent 1.6px) 0 0/7px 7px,linear-gradient(145deg,#305e67,#163e55 70%);clip-path:polygon(10% 0,100% 0,100% 100%,0 100%)}
+.rose .rf-emblem img {display:block;width:94%;height:auto;max-height:160px;object-fit:contain;filter:drop-shadow(3px 4px 0 #361537);border:0;border-radius:0;transform:rotate(-7deg)}
+.rose nav {background:#421735;border-bottom:3px solid #411531;padding:5px 8px;gap:4px}
+.rose nav button {border:1px solid #f59d9d;background:#ffd2ac;color:#491530;font-weight:750}
+.rose nav button[aria-pressed=true] {border-color:#ff7597;background:#a62259;color:#fff9ed}
+.rose fieldset {background:linear-gradient(122deg,#fff1da,#fff8eb 56%,#ffe8da);padding:10px clamp(10px,2.4cqw,25px) 20px}
+.rose fieldset h3 {display:flex;align-items:center;gap:8px;margin:15px 0 8px;border:0;color:#67153e;font-weight:800}
+.rose fieldset h3:after {content:"";flex:1;height:3px;background:linear-gradient(90deg,#dd5078 10%,#ffbb96 70%,transparent)}
+.rose.rf-beast .stats {gap:clamp(3px,1cqw,12px);padding:5px 4px 8px}
+.rose.rf-beast .stats label {--badge:#b32459;background:linear-gradient(155deg,var(--badge) 65%,color-mix(in srgb,var(--badge),#270e36 32%) 66%);max-width:150px;width:100%;justify-self:center;padding:11px 1px 17px}
+.rose.rf-beast .stats label:nth-child(2){--badge:#006a70}
+.rose.rf-beast .stats label:nth-child(3){--badge:#9a194b}
+.rose.rf-beast .stats label:nth-child(4){--badge:#624384}
+.rose.rf-beast .stats label:nth-child(5){--badge:#2c536f}
+.rose .rf-feral {position:relative;margin:8px 0 12px;padding:10px 14px 10px 17px;border-radius:3px;border-left:6px solid #ff827b;color:#fff7e2;background:radial-gradient(circle,#80dbc325 1px,transparent 1.5px) right/8px 8px,linear-gradient(115deg,#124d56,#205f63);box-shadow:2px 3px 0 #d9b6aa}
+.rose .rf-feral h3,.rose .rf-feral summary {color:#fff3dc}
+.rose .rf-feral h3 {margin:0 0 5px}
+.rose .rf-feral h3:after {background:linear-gradient(90deg,#8fe0cd75,transparent)}
+.rose .rf-feral p {margin:5px 0}
+.rose .rf-feral .claws i {border-color:#ffb9ad}
+.rose .rf-feral .claws .filled {background:#ff948b}
+.rose .rf-step-buttons {display:flex;gap:7px;flex-wrap:wrap}
+.rose .rf-step-buttons button {width:auto;background:#ffe8c8;border-color:#ffc6a6;color:#4f1b3c;font-weight:700}
+.rose .condition-list {gap:4px;padding:6px;background:#f8cfce;border:1px solid #dc8fa2;border-radius:5px}
+.rf-beast .condition-list label {background:#fff1df;border-radius:4px;padding:5px 1px;min-height:44px}
+.rf-beast .condition-list label:has(input:checked) {background:#841f49;color:#fff6e8}
+.rf-beast .condition-list input:checked + .condition-heart:before {color:#ffb7bb}
+.rose .rf-move {background:#6e1d48;color:#fff4df;border:1px solid #54203b;padding:4px 12px}
+.rose article:has(.rf-move){background:linear-gradient(100deg,#ffe5cc,#fff8eb);border-left:4px solid #c7426b}
+.rose article:has(.rf-move):nth-of-type(even){border-left-color:#297373}
+@container(max-width:480px){
+ .rose.rf-beast .illustrated{grid-template-columns:25% minmax(0,1fr) 19%}
+ .rose .identity{padding:7px;gap:1px}
+ .rose .identity-fields{gap:3px}
+ .rose .condition-list label{font-size:10px}
+ .rose .rf-emblem{padding:3px}
+}
+
+.rose .rf-reference {margin:14px 0}
+.rose .rf-reference>summary {cursor:pointer;font-weight:750;color:#58203d;padding:8px 0}
+.rose .rf-rule {--rule:#563754;--tint:#fff4ea;position:relative;background:var(--tint);color:#322433;border:1px solid var(--rule);border-radius:8px;margin:12px 0;padding:0 12px 12px;overflow:hidden}
+.rose .rf-stagger {--rule:#792243;--tint:#fff0e4}
+.rose .rf-kiss {--rule:#94405a;--tint:#ffebed}
+.rose .rf-recovery {--rule:#16565c;--tint:#eff7ef}
+.rose .rf-truths {--rule:#493053;--tint:#fff4e8}
+.rose .rf-rule .rf-rule-title {position:static;display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--rule);color:#fff7e6;margin:0 -12px 9px;padding:8px 12px;border:0}
+.rose .rf-rule-title:after,.rose .rf-rule .rf-rule-title h3:after {display:none}
+.rose .rf-rule .rf-rule-title h3 {display:block;margin:0;padding:0;border:0;color:inherit;font:italic 780 19px/1.2 system-ui}
+.rose .rf-rule-title>span {flex:none;font-weight:800;font-size:12px;padding:2px 8px;border-radius:20px;background:#fff0d9;color:#501735}
+.rose .rf-rule p {margin:5px 0;line-height:1.45}
+.rose .rf-rule .rf-options {display:grid;gap:5px;margin:8px 0 0;padding:0;list-style:none}
+.rose .rf-options li {background:#fffaf0;border-inline-start:3px solid #d86b86;padding:5px 9px}
+.rose .rf-recovery .rf-emotions {list-style:none;padding:0;margin:0;display:grid;gap:3px}
+.rose .rf-emotion {--tone:#684176;display:grid;grid-template-columns: minmax(88px,23%) 1fr;gap:3px 8px;align-items:baseline;border-left:4px solid var(--tone);background:#fffaf1;padding:6px 9px;line-height:1.35}
+.rose .emotion-read {--tone:#a32950}.rose .emotion-fight {--tone:#774687}.rose .emotion-care {--tone:#375e91}.rose .emotion-defy {--tone:#21665d}.rose .emotion-entice {--tone:#974319}
+.rose .rf-emotion strong {color:var(--tone)}
+.rose .rf-emotion.is-marked {box-shadow:inset 0 0 0 1px var(--tone)}
+.rose .rf-marked {grid-column:1;grid-row:2;justify-self:start;padding:1px 5px;background:var(--tone);color:white;border-radius:3px;font-size:10px}
+.rose .rf-truth-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:12px}
+.rose .rf-truth-grid h4 {color:#61213e;font:750 15px/1.25 system-ui;margin:2px 0 6px}
+.rose .rf-truth-grid h4 span {color:#a32250}
+.rose .rf-truth-grid blockquote {color:#42213c;background:#f5dbdf;border:0;border-inline-start:3px solid #ae4262;margin:8px 0 0;padding:6px 8px;font-style:italic}
+
+/* Papel de cómic con trama y dos tintas en los márgenes de las pestañas. */
+.rose fieldset {
+  background-color:#f8dfdb;
+  background-image:
+    radial-gradient(ellipse at 42% 34%,#fff0dd 0%,#fff0ddbb 42%,transparent 77%),
+    radial-gradient(circle at 1px 1px,#65395c25 1px,transparent 1.4px),
+    linear-gradient(118deg,#efaec5 0%,#f8d7cb 29%,#f4dbc8 62%,#acd8d0 100%);
+  background-size:auto,7px 7px,auto;
+}
+.rose .rf-entry {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 10px;padding:9px 12px;border-left:4px solid #af3664;background:#fff2df}
+.rose .rf-entry>:first-child {grid-column:1;grid-row:1;justify-self:start}
+.rose .rf-entry>small {grid-column:1/-1;grid-row:2}
+.rose details.rf-help {display:contents}
+.rose .rf-help>summary {grid-column:2;grid-row:1;justify-self:end;cursor:pointer;list-style:none;border:1px solid #287174;border-radius:12px;padding:3px 9px;color:#164f54;background:#e8f4e8;font:700 12px/1.35 system-ui}
+.rose .rf-help>summary::-webkit-details-marker {display:none}
+.rose .rf-help>summary {display:grid;place-items:center;width:34px;height:32px;padding:0;border-radius:8px}
+.rose .rf-help>summary::before,.rose .rf-help>summary::after {content:none}
+.rose .rf-help[open]>summary {color:white;background:#16565c}
+.rose .rf-help>summary svg {display:block;pointer-events:none}
+.rose .rf-help>summary:focus-visible {outline:3px solid #00837e;outline-offset:2px}
+.rose .rf-help::details-content {grid-column:1/-1;grid-row:3}
+.rose .rf-help-body {grid-column:1/-1;grid-row:3;min-width:0;background:#fff8e9;border-top:2px solid #73b5ad;padding:9px 10px;color:#392035}
+.rose .rf-help:not([open]) .rf-help-body {display:none}
+.rose .rf-help-body p,.rose .rf-help-body h4 {margin:4px 0}
+.rose .rf-help-body dl {display:grid;grid-template-columns:auto 1fr;gap:5px 9px;margin:9px 0}
+.rose .rf-help-body dt {color:#7a204b;font-weight:800}
+.rose .rf-help-body dd {margin:0}
+.rose .rf-help-body ul {margin:5px 0 7px;padding-left:1.4em}
+
+/* La ayuda tiene fondo claro incluso cuando la aplicación usa el tema oscuro. */
+.rosa-sheet .rose .rf-help-body :is(dl,dd,p,li,b,strong,ul) {
+  color:#352332;opacity:1;text-shadow:none;
+}
+.rosa-sheet .rose .rf-help-body :is(dt,h4) {
+  color:#6a1942;opacity:1;text-shadow:none;
+}
+.rosa-sheet .rose .rf-help-body h4 {font:750 15px/1.35 system-ui}
+
+.rose .rf-modifiers {flex-wrap:wrap;gap:4px 12px}
+.rose .rf-modifiers>div {display:flex;flex-wrap:wrap;gap:4px 10px}
+.rose .rf-modifiers label {display:inline-flex;align-items:center;gap:4px;font-size:12px}
+.rose .rf-modifiers select {min-width:3.3em;padding:2px}
+.rose .rf-resource-counter {display:inline-flex;align-items:center;gap:.5rem;margin:.3rem 0;font-weight:600}
+.rose .rf-resource-counter select {width:auto}
+
+.rose .rf-kiss-button {
+  display: inline-grid; place-items: center; vertical-align: middle;
+  width: 1.8rem; height: 1.8rem; padding: 0; border-radius: 50%;
+  color: #962044; background: #fff1f4; border: 1px solid #ba6380;
+}
+.rf-kiss-fireworks {
+  position: fixed; inset: 0; z-index: 2147483647;
+  overflow: hidden; pointer-events: none; user-select: none;
+}
+.rf-kiss-fireworks > span {
+  position: absolute; line-height: 1; text-shadow: 0 0 5px currentColor;
+}
+
+.rf-choice .rf-book-portrait {
+  float: right; width: min(45%, 180px); aspect-ratio: 1;
+  margin: 0 0 .75rem .9rem; object-fit: cover; border: 2px solid #531431;
+}
+
+.rf-advance label {display:grid;gap:4px;margin:.7em 0}
+.rf-advance select {width:100%;max-width:100%}
+
+.chat-message .rf-chat-card {
+  display:block; min-width:0; width:100%; overflow:hidden; margin:.45em 0;
+  border:2px solid #451b39; border-radius:5px; background:#fff3dd; color:#38172d;
+  box-shadow:2px 2px 0 #673247; text-align:left; font:normal 14px/1.4 system-ui,sans-serif;
+}
+.rf-chat-heading {display:flex;align-items:center;justify-content:space-between;gap:.45em;padding:.4em .65em;color:#fff4e0;background:#762444}
+.rf-chat-heading strong {font:bold italic 1.15em/1.2 Georgia,serif;color:inherit}
+.rf-chat-heading b {flex:none;padding:0 .4em;border-radius:4px;background:#ffe5a0;color:#482338}
+.rf-chat-body {position:relative;isolation:isolate;padding:.5em .7em 1.2em}
+.rf-chat-body::after {content:"♥ ♥";position:absolute;right:.4em;bottom:-.05em;z-index:-1;pointer-events:none;color:#b21952;opacity:.17;font:bold 24px/1 Georgia,serif;transform:rotate(-9deg)}
+.rf-chat-body small {color:#624254;font-weight:600}
+.rf-chat-body p {margin:.4em 0 0}
+.rf-chat-body ul {padding-left:1.35em;margin:.4em 0 0}
+.chat-message .message-header .flavor-text:has(.rf-chat-card) {flex-basis:100%;width:100%;min-width:0}
+
+.rose .rf-npc-note {display:block;margin:.8em 0;font-weight:600}
+.rose .rf-npc-note textarea {display:block;margin-top:.25em;font-weight:400}

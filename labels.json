@@ -1,0 +1,8 @@
+{
+  "TYPES": {
+    "Actor": {
+      "heroina": "Protagonista",
+      "npc": "Personaje no jugador (PNJ)"
+    }
+  }
+}

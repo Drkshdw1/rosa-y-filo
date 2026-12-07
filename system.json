@@ -1,0 +1,97 @@
+{
+  "id": "tsl-rosa",
+  "title": "Rosa y Filo · ES",
+  "description": "Adaptación de mesa no oficial para Thirsty Sword Lesbians con nueve arquetipos ilustrados.",
+  "version": "1.0.2",
+  "compatibility": {
+    "minimum": "14",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "Proyecto de mesa de Edu"
+    }
+  ],
+  "esmodules": [
+    "main.mjs"
+  ],
+  "styles": [
+    "sheet.css"
+  ],
+  "documentTypes": {
+    "Actor": {
+      "heroina": {},
+      "npc": {}
+    }
+  },
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "labels.json"
+    },
+    {
+      "lang": "es",
+      "name": "Español",
+      "path": "labels.json"
+    }
+  ],
+  "packs": [
+    {
+      "name": "arquetipos",
+      "label": "Arquetipos ilustrados",
+      "path": "packs/arquetipos",
+      "type": "JournalEntry",
+      "system": "tsl-rosa",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "TRUSTED": "OBSERVER",
+        "ASSISTANT": "OWNER",
+        "GAMEMASTER": "OWNER"
+      }
+    },
+    {
+      "name": "movimientos",
+      "label": "Movimientos",
+      "path": "packs/movimientos",
+      "type": "JournalEntry",
+      "system": "tsl-rosa",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "TRUSTED": "OBSERVER",
+        "ASSISTANT": "OWNER",
+        "GAMEMASTER": "OWNER"
+      }
+    },
+    {
+      "name": "manual",
+      "label": "Manual de jugadores",
+      "path": "packs/manual",
+      "type": "JournalEntry",
+      "system": "tsl-rosa",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "TRUSTED": "OBSERVER",
+        "ASSISTANT": "OWNER",
+        "GAMEMASTER": "OWNER"
+      }
+    },
+    {
+      "name": "pantalla",
+      "label": "Pantalla de GM",
+      "path": "packs/pantalla",
+      "type": "JournalEntry",
+      "system": "tsl-rosa",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER",
+        "GAMEMASTER": "OWNER"
+      }
+    }
+  ],
+  "socket": true,
+  "url": "https://github.com/Drkshdw1/rosa-y-filo",
+  "manifest": "https://github.com/Drkshdw1/rosa-y-filo/releases/latest/download/system.json",
+  "download": "https://github.com/Drkshdw1/rosa-y-filo/releases/download/v1.0.2/Rosa-y-Filo-1.0.2.zip"
+}

@@ -1,0 +1,14 @@
+<div class="rosa-scroll"><div class="rose rf-classic rf-npc">
+  {{{banner}}}
+  <fieldset {{#unless editable}}disabled{{/unless}}>
+    <h3>Condiciones</h3>
+    <div class="chips">
+      {{#each conditions}}
+      <label><input type="checkbox" name="system.conditions.{{key}}" {{#if marked}}checked{{/if}}> {{label}}</label>
+      {{/each}}
+    </div>
+    {{#each notes}}
+    <label class="rf-npc-note">{{label}}<textarea name="system.{{key}}" rows="2">{{value}}</textarea></label>
+    {{/each}}
+  </fieldset>
+</div></div>
