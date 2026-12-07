@@ -2,7 +2,7 @@
   "id": "tsl-rosa",
   "title": "Rosa y Filo · ES",
   "description": "Adaptación de mesa no oficial para Thirsty Sword Lesbians con nueve arquetipos ilustrados.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "compatibility": {
     "minimum": "14",
     "maximum": "14"
@@ -93,5 +93,7 @@
   "socket": true,
   "url": "https://github.com/Drkshdw1/rosa-y-filo",
   "manifest": "https://github.com/Drkshdw1/rosa-y-filo/releases/latest/download/system.json",
-  "download": "https://github.com/Drkshdw1/rosa-y-filo/releases/download/v1.0.2/Rosa-y-Filo-1.0.2.zip"
+  "download": "https://github.com/Drkshdw1/rosa-y-filo/releases/download/v1.0.3/Rosa-y-Filo-1.0.3.zip",
+  "license": "https://github.com/Drkshdw1/rosa-y-filo/blob/main/LICENSE",
+  "readme": "https://github.com/Drkshdw1/rosa-y-filo/blob/main/README.md"
 }

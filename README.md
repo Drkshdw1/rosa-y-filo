@@ -1,29 +1,21 @@
-
 # 🌹 Rosa y Filo
 
 Implementación independiente y no oficial en español de **Thirsty Sword Lesbians** para Foundry VTT 14.
 
-*Porque no todas las heridas las provoca una espada, ni todas las batallas se ganan empuñando una.*
-
 ## Características
 
-- Nueve arquetipos ilustrados.
-- Creación guiada de personajes.
-- Fichas personalizadas de PJ y PNJ.
-- Movimientos y tiradas automatizadas.
-- Gestión de condiciones, hilos y recursos.
-- Sistema automatizado de avances.
-- Compendios de arquetipos y movimientos.
-- Manual de jugadores y pantalla de GM.
-- Tarjetas personalizadas en el chat.
-- Efectos visuales.
-- Dirección artística inspirada en el cómic romántico.
+- Nueve arquetipos ilustrados, creación guiada y fichas de PJ y PNJ.
+- Movimientos, tiradas, condiciones, hilos y avances.
+- Compendios de arquetipos, movimientos, manual de jugadores y pantalla de GM.
+- Tarjetas de chat y efectos visuales.
 
 ## Instalación
 
-En Foundry VTT, abre Sistemas de juego → Instalar sistema e introduce la siguiente URL en el campo Manifest URL:
+En Foundry VTT, abre Sistemas de juego → Instalar sistema e introduce la URL del manifiesto :
 
+```text
 https://github.com/Drkshdw1/rosa-y-filo/releases/latest/download/system.json
+```
 
 ## Capturas
 
@@ -33,45 +25,19 @@ https://github.com/Drkshdw1/rosa-y-filo/releases/latest/download/system.json
 
 ![Vínculos](screenshots/Ficha-PJ-Vinculos.png)
 
-## Desarrollo
+# Licencias y créditos
 
-- Desarrollo y adaptación: Eduardo Fernández (Drkshdw1).
-- Traducción propia al español con asistencia de inteligencia artificial.
-- Ilustraciones generadas mediante inteligencia artificial.
-- Interfaz y automatizaciones desarrolladas específicamente para Foundry VTT.
+This work uses material from the Thirsty Sword Lesbians roleplaying game (found at https://swordlesbians.com), designed by April Kit Walsh and published by Evil Hat Productions, LLC, pursuant to the open license available at https://poweredbylesbians.com.
 
-## Créditos y licencia
+- Código propio de Rosa y Filo: MIT (véase LICENSE). Esta licencia no se extiende a material de terceros ni a los textos de reglas incorporados al código.
+- Textos de reglas originales utilizados, traducciones, resúmenes y adaptaciones, incluso cuando estén integrados en archivos de código, compendios o láminas: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/legalcode.es. Licencia original: https://poweredbylesbians.com/license/. Se han traducido y adaptado al español para Foundry VTT con asistencia de IA.
+- Ilustraciones: generadas mediante IA para este proyecto, según su autor. No se incluyen deliberadamente ilustraciones originales del manual. No se reivindican derechos exclusivos sobre material generado por IA que no esté protegido; cualquier derecho de terceros permanece intacto. MIT no se aplica a estas ilustraciones.
+- Proyecto independiente y no oficial; sin afiliación ni respaldo de Evil Hat Productions o April Kit Walsh.
 
-Rosa y Filo utiliza material del juego de rol Thirsty Sword Lesbians, diseñado por April Kit Walsh y publicado por Evil Hat Productions, LLC.
+## Versión 1.0.3
 
-- Juego original: https://swordlesbians.com
-- Licencia original: https://poweredbylesbians.com/license/
+Actualización documental y licencias; sin cambios de mecánicas. Instalación remota pendiente de validar.
 
-Los textos originales utilizados y sus traducciones y adaptaciones se distribuyen bajo la licencia Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+## Colaboración
 
-https://creativecommons.org/licenses/by-sa/4.0/
-
-Los textos han sido traducidos y adaptados al español para su implementación digital en Foundry VTT.
-
-No se han utilizado las ilustraciones originales del manual.
-
-Rosa y Filo es un proyecto independiente y no oficial, sin afiliación, patrocinio ni respaldo de Evil Hat Productions o April Kit Walsh.
-
-## Versión 1.0.2
-
-Primera versión preparada para su distribución mediante GitHub.
-
-- Configuración de instalación remota.
-- Infraestructura de actualizaciones.
-- Documentación del proyecto.
-- Sin cambios en las mecánicas de juego.
-
-## Colaboración y errores
-
-Puedes comunicar errores, sugerencias y propuestas de mejora a través de la sección Issues del repositorio.
-
-## Agradecimientos
-
-A los creadores de Thirsty Sword Lesbians y a toda la comunidad de Foundry VTT.
-
-🌹 Desenvainad vuestras espadas, cuestionad vuestras convicciones y enamoraos de quien no debéis.
+Se aceptan mejoras y reportes en [Issues](https://github.com/Drkshdw1/rosa-y-filo/issues).
